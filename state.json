@@ -21,17 +21,6 @@
     "result_alert_sent": false,
     "title": "Core PCE Price Index m/m"
   },
-  "USD_FOMC Meeting Minutes_2026-11-18T14:00:00-05:00": {
-    "actual": "",
-    "country": "USD",
-    "event_time": "2026-11-18T14:00:00-05:00",
-    "forecast": "",
-    "impact": "High",
-    "pre_alert_sent": true,
-    "previous": "",
-    "result_alert_sent": false,
-    "title": "FOMC Meeting Minutes"
-  },
   "USD_FOMC Member Waller Speaks_2026-11-20T08:25:00-05:00": {
     "actual": "",
     "country": "USD",
