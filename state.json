@@ -1,4 +1,15 @@
 {
+  "USD_Average Hourly Earnings m/m_2026-12-04T08:30:00-05:00": {
+    "actual": "",
+    "country": "USD",
+    "event_time": "2026-12-04T08:30:00-05:00",
+    "forecast": "0.3%",
+    "impact": "High",
+    "pre_alert_sent": false,
+    "previous": "0.4%",
+    "result_alert_sent": false,
+    "title": "Average Hourly Earnings m/m"
+  },
   "USD_CB Consumer Confidence_2026-11-24T10:00:00-05:00": {
     "actual": "",
     "country": "USD",
@@ -54,6 +65,50 @@
     "result_alert_sent": false,
     "title": "Flash Services PMI"
   },
+  "USD_ISM Manufacturing PMI_2026-12-01T10:00:00-05:00": {
+    "actual": "",
+    "country": "USD",
+    "event_time": "2026-12-01T10:00:00-05:00",
+    "forecast": "55.2",
+    "impact": "Medium",
+    "pre_alert_sent": false,
+    "previous": "55.5",
+    "result_alert_sent": false,
+    "title": "ISM Manufacturing PMI"
+  },
+  "USD_ISM Services PMI_2026-12-03T10:00:00-05:00": {
+    "actual": "",
+    "country": "USD",
+    "event_time": "2026-12-03T10:00:00-05:00",
+    "forecast": "54.6",
+    "impact": "Medium",
+    "pre_alert_sent": false,
+    "previous": "54.5",
+    "result_alert_sent": false,
+    "title": "ISM Services PMI"
+  },
+  "USD_JOLTS Job Openings_2026-12-01T10:00:00-05:00": {
+    "actual": "",
+    "country": "USD",
+    "event_time": "2026-12-01T10:00:00-05:00",
+    "forecast": "7.49M",
+    "impact": "Medium",
+    "pre_alert_sent": false,
+    "previous": "7.52M",
+    "result_alert_sent": false,
+    "title": "JOLTS Job Openings"
+  },
+  "USD_Non-Farm Employment Change_2026-12-04T08:30:00-05:00": {
+    "actual": "",
+    "country": "USD",
+    "event_time": "2026-12-04T08:30:00-05:00",
+    "forecast": "92K",
+    "impact": "High",
+    "pre_alert_sent": false,
+    "previous": "165K",
+    "result_alert_sent": false,
+    "title": "Non-Farm Employment Change"
+  },
   "USD_Philly Fed Manufacturing Index_2026-11-19T08:30:00-05:00": {
     "actual": "",
     "country": "USD",
@@ -86,6 +141,28 @@
     "previous": "3.4%",
     "result_alert_sent": false,
     "title": "Prelim GDP q/q"
+  },
+  "USD_Prelim UoM Consumer Sentiment_2026-12-04T10:00:00-05:00": {
+    "actual": "",
+    "country": "USD",
+    "event_time": "2026-12-04T10:00:00-05:00",
+    "forecast": "53.1",
+    "impact": "Medium",
+    "pre_alert_sent": false,
+    "previous": "51.0",
+    "result_alert_sent": false,
+    "title": "Prelim UoM Consumer Sentiment"
+  },
+  "USD_Prelim UoM Inflation Expectations_2026-12-04T10:00:00-05:00": {
+    "actual": "",
+    "country": "USD",
+    "event_time": "2026-12-04T10:00:00-05:00",
+    "forecast": "",
+    "impact": "Medium",
+    "pre_alert_sent": false,
+    "previous": "4.3%",
+    "result_alert_sent": false,
+    "title": "Prelim UoM Inflation Expectations"
   },
   "USD_President Trump Speaks_2026-11-20T12:00:00-05:00": {
     "actual": "",
@@ -141,6 +218,17 @@
     "previous": "203K",
     "result_alert_sent": false,
     "title": "Unemployment Claims"
+  },
+  "USD_Unemployment Rate_2026-12-04T08:30:00-05:00": {
+    "actual": "",
+    "country": "USD",
+    "event_time": "2026-12-04T08:30:00-05:00",
+    "forecast": "4.1%",
+    "impact": "High",
+    "pre_alert_sent": false,
+    "previous": "4.1%",
+    "result_alert_sent": false,
+    "title": "Unemployment Rate"
   },
   "__meta__": {
     "last_summary_week": "2026-W48"
