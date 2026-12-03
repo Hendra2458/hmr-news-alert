@@ -32,28 +32,6 @@
     "result_alert_sent": false,
     "title": "Core PCE Price Index m/m"
   },
-  "USD_Flash Manufacturing PMI_2026-11-23T09:45:00-05:00": {
-    "actual": "",
-    "country": "USD",
-    "event_time": "2026-11-23T09:45:00-05:00",
-    "forecast": "54.5",
-    "impact": "Medium",
-    "pre_alert_sent": false,
-    "previous": "56.0",
-    "result_alert_sent": false,
-    "title": "Flash Manufacturing PMI"
-  },
-  "USD_Flash Services PMI_2026-11-23T09:45:00-05:00": {
-    "actual": "",
-    "country": "USD",
-    "event_time": "2026-11-23T09:45:00-05:00",
-    "forecast": "55.6",
-    "impact": "Medium",
-    "pre_alert_sent": false,
-    "previous": "57.9",
-    "result_alert_sent": false,
-    "title": "Flash Services PMI"
-  },
   "USD_ISM Manufacturing PMI_2026-12-01T10:00:00-05:00": {
     "actual": "",
     "country": "USD",
