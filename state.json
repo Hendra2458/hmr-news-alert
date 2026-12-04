@@ -10,17 +10,6 @@
     "result_alert_sent": false,
     "title": "Average Hourly Earnings m/m"
   },
-  "USD_CB Consumer Confidence_2026-11-24T10:00:00-05:00": {
-    "actual": "",
-    "country": "USD",
-    "event_time": "2026-11-24T10:00:00-05:00",
-    "forecast": "92.4",
-    "impact": "Medium",
-    "pre_alert_sent": false,
-    "previous": "91.7",
-    "result_alert_sent": false,
-    "title": "CB Consumer Confidence"
-  },
   "USD_Core PCE Price Index m/m_2026-11-25T08:30:00-05:00": {
     "actual": "",
     "country": "USD",
