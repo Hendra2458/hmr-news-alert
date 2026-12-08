@@ -175,6 +175,17 @@
     "result_alert_sent": false,
     "title": "Prelim UoM Inflation Expectations"
   },
+  "USD_Treasury Sec Bessent Speaks_2026-12-08T09:30:00-05:00": {
+    "actual": "",
+    "country": "USD",
+    "event_time": "2026-12-08T09:30:00-05:00",
+    "forecast": "",
+    "impact": "Medium",
+    "pre_alert_sent": false,
+    "previous": "",
+    "result_alert_sent": false,
+    "title": "Treasury Sec Bessent Speaks"
+  },
   "USD_Unemployment Rate_2026-12-04T08:30:00-05:00": {
     "actual": "",
     "country": "USD",
