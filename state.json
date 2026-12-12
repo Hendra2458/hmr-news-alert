@@ -109,17 +109,6 @@
     "result_alert_sent": false,
     "title": "Federal Funds Rate"
   },
-  "USD_ISM Manufacturing PMI_2026-12-01T10:00:00-05:00": {
-    "actual": "",
-    "country": "USD",
-    "event_time": "2026-12-01T10:00:00-05:00",
-    "forecast": "55.0",
-    "impact": "Medium",
-    "pre_alert_sent": false,
-    "previous": "55.5",
-    "result_alert_sent": false,
-    "title": "ISM Manufacturing PMI"
-  },
   "USD_ISM Services PMI_2026-12-03T10:00:00-05:00": {
     "actual": "",
     "country": "USD",
@@ -130,17 +119,6 @@
     "previous": "54.5",
     "result_alert_sent": false,
     "title": "ISM Services PMI"
-  },
-  "USD_JOLTS Job Openings_2026-12-01T10:00:00-05:00": {
-    "actual": "",
-    "country": "USD",
-    "event_time": "2026-12-01T10:00:00-05:00",
-    "forecast": "7.44M",
-    "impact": "Medium",
-    "pre_alert_sent": false,
-    "previous": "7.52M",
-    "result_alert_sent": false,
-    "title": "JOLTS Job Openings"
   },
   "USD_Non-Farm Employment Change_2026-12-04T08:30:00-05:00": {
     "actual": "",
