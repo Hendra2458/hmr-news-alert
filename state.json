@@ -54,6 +54,28 @@
     "result_alert_sent": false,
     "title": "Core CPI y/y"
   },
+  "USD_Core PPI m/m_2026-12-15T08:30:00-05:00": {
+    "actual": "",
+    "country": "USD",
+    "event_time": "2026-12-15T08:30:00-05:00",
+    "forecast": "0.2%",
+    "impact": "High",
+    "pre_alert_sent": false,
+    "previous": "0.3%",
+    "result_alert_sent": false,
+    "title": "Core PPI m/m"
+  },
+  "USD_Core Retail Sales m/m_2026-12-16T08:30:00-05:00": {
+    "actual": "",
+    "country": "USD",
+    "event_time": "2026-12-16T08:30:00-05:00",
+    "forecast": "-0.1%",
+    "impact": "High",
+    "pre_alert_sent": false,
+    "previous": "0.6%",
+    "result_alert_sent": false,
+    "title": "Core Retail Sales m/m"
+  },
   "USD_FOMC Economic Projections_2026-12-09T14:00:00-05:00": {
     "actual": "",
     "country": "USD",
@@ -131,6 +153,28 @@
     "result_alert_sent": false,
     "title": "Non-Farm Employment Change"
   },
+  "USD_PPI m/m_2026-12-15T08:30:00-05:00": {
+    "actual": "",
+    "country": "USD",
+    "event_time": "2026-12-15T08:30:00-05:00",
+    "forecast": "-0.2%",
+    "impact": "High",
+    "pre_alert_sent": false,
+    "previous": "0.3%",
+    "result_alert_sent": false,
+    "title": "PPI m/m"
+  },
+  "USD_Philly Fed Manufacturing Index_2026-12-17T08:30:00-05:00": {
+    "actual": "",
+    "country": "USD",
+    "event_time": "2026-12-17T08:30:00-05:00",
+    "forecast": "11.8",
+    "impact": "Medium",
+    "pre_alert_sent": false,
+    "previous": "6.3",
+    "result_alert_sent": false,
+    "title": "Philly Fed Manufacturing Index"
+  },
   "USD_Prelim UoM Consumer Sentiment_2026-12-04T10:00:00-05:00": {
     "actual": "",
     "country": "USD",
@@ -152,6 +196,39 @@
     "previous": "4.3%",
     "result_alert_sent": false,
     "title": "Prelim UoM Inflation Expectations"
+  },
+  "USD_Retail Sales m/m_2026-12-16T08:30:00-05:00": {
+    "actual": "",
+    "country": "USD",
+    "event_time": "2026-12-16T08:30:00-05:00",
+    "forecast": "0.0%",
+    "impact": "High",
+    "pre_alert_sent": false,
+    "previous": "0.2%",
+    "result_alert_sent": false,
+    "title": "Retail Sales m/m"
+  },
+  "USD_Revised UoM Consumer Sentiment_2026-12-18T10:00:00-05:00": {
+    "actual": "",
+    "country": "USD",
+    "event_time": "2026-12-18T10:00:00-05:00",
+    "forecast": "55.8",
+    "impact": "Medium",
+    "pre_alert_sent": false,
+    "previous": "55.7",
+    "result_alert_sent": false,
+    "title": "Revised UoM Consumer Sentiment"
+  },
+  "USD_Revised UoM Inflation Expectations_2026-12-18T10:00:00-05:00": {
+    "actual": "",
+    "country": "USD",
+    "event_time": "2026-12-18T10:00:00-05:00",
+    "forecast": "",
+    "impact": "Medium",
+    "pre_alert_sent": false,
+    "previous": "3.5%",
+    "result_alert_sent": false,
+    "title": "Revised UoM Inflation Expectations"
   },
   "USD_Treasury Sec Bessent Speaks_2026-12-08T09:30:00-05:00": {
     "actual": "",
