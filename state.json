@@ -21,17 +21,6 @@
     "result_alert_sent": false,
     "title": "Core PCE Price Index m/m"
   },
-  "USD_Core Retail Sales m/m_2026-12-16T08:30:00-05:00": {
-    "actual": "",
-    "country": "USD",
-    "event_time": "2026-12-16T08:30:00-05:00",
-    "forecast": "-0.1%",
-    "impact": "High",
-    "pre_alert_sent": false,
-    "previous": "0.6%",
-    "result_alert_sent": false,
-    "title": "Core Retail Sales m/m"
-  },
   "USD_Final GDP Price Index q/q_2026-12-23T08:30:00-05:00": {
     "actual": "",
     "country": "USD",
@@ -64,17 +53,6 @@
     "previous": "6.3",
     "result_alert_sent": false,
     "title": "Philly Fed Manufacturing Index"
-  },
-  "USD_Retail Sales m/m_2026-12-16T08:30:00-05:00": {
-    "actual": "",
-    "country": "USD",
-    "event_time": "2026-12-16T08:30:00-05:00",
-    "forecast": "0.0%",
-    "impact": "High",
-    "pre_alert_sent": false,
-    "previous": "0.2%",
-    "result_alert_sent": false,
-    "title": "Retail Sales m/m"
   },
   "USD_Revised UoM Consumer Sentiment_2026-12-18T10:00:00-05:00": {
     "actual": "",
