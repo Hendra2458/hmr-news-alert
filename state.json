@@ -21,6 +21,17 @@
     "result_alert_sent": false,
     "title": "Core PCE Price Index m/m"
   },
+  "USD_FOMC Meeting Minutes_2026-12-30T14:00:00-05:00": {
+    "actual": "",
+    "country": "USD",
+    "event_time": "2026-12-30T14:00:00-05:00",
+    "forecast": "",
+    "impact": "High",
+    "pre_alert_sent": false,
+    "previous": "",
+    "result_alert_sent": false,
+    "title": "FOMC Meeting Minutes"
+  },
   "USD_Final GDP Price Index q/q_2026-12-23T08:30:00-05:00": {
     "actual": "",
     "country": "USD",
