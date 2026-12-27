@@ -54,17 +54,6 @@
     "result_alert_sent": false,
     "title": "Final GDP q/q"
   },
-  "USD_Philly Fed Manufacturing Index_2026-12-17T08:30:00-05:00": {
-    "actual": "",
-    "country": "USD",
-    "event_time": "2026-12-17T08:30:00-05:00",
-    "forecast": "12.3",
-    "impact": "Medium",
-    "pre_alert_sent": false,
-    "previous": "6.3",
-    "result_alert_sent": false,
-    "title": "Philly Fed Manufacturing Index"
-  },
   "USD_Revised UoM Consumer Sentiment_2026-12-18T10:00:00-05:00": {
     "actual": "",
     "country": "USD",
