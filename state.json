@@ -1,15 +1,4 @@
 {
-  "USD_Core PCE Price Index m/m_2026-12-23T08:30:00-05:00": {
-    "actual": "",
-    "country": "USD",
-    "event_time": "2026-12-23T08:30:00-05:00",
-    "forecast": "0.2%",
-    "impact": "High",
-    "pre_alert_sent": false,
-    "previous": "0.3%",
-    "result_alert_sent": false,
-    "title": "Core PCE Price Index m/m"
-  },
   "USD_FOMC Meeting Minutes_2026-12-30T14:00:00-05:00": {
     "actual": "",
     "country": "USD",
@@ -20,28 +9,6 @@
     "previous": "",
     "result_alert_sent": false,
     "title": "FOMC Meeting Minutes"
-  },
-  "USD_Final GDP Price Index q/q_2026-12-23T08:30:00-05:00": {
-    "actual": "",
-    "country": "USD",
-    "event_time": "2026-12-23T08:30:00-05:00",
-    "forecast": "1.9%",
-    "impact": "Medium",
-    "pre_alert_sent": false,
-    "previous": "1.9%",
-    "result_alert_sent": false,
-    "title": "Final GDP Price Index q/q"
-  },
-  "USD_Final GDP q/q_2026-12-23T08:30:00-05:00": {
-    "actual": "",
-    "country": "USD",
-    "event_time": "2026-12-23T08:30:00-05:00",
-    "forecast": "4.3%",
-    "impact": "High",
-    "pre_alert_sent": false,
-    "previous": "4.3%",
-    "result_alert_sent": false,
-    "title": "Final GDP q/q"
   },
   "USD_President Trump Speaks_2026-12-28T09:30:00-05:00": {
     "actual": "",
